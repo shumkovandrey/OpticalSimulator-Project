@@ -1,0 +1,217 @@
+[
+    {
+        "name": "Источник 3",
+        "type": "emitter",
+        "params": {
+            "origin": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "num_rays": 30,
+            "min_offset": -1.0,
+            "max_offset": 1.0,
+            "wavelength": 550.0,
+            "color": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "energy": 0.16,
+            "current_n": 1.0,
+            "num_spectral_bands": 7,
+            "ray_class": "Ray",
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": null,
+                "absorption_range": null,
+                "color": [
+                    0.0,
+                    1.0,
+                    1.0
+                ],
+                "opacity": 0.5,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Линза 2",
+        "type": "lens",
+        "params": {
+            "origin": [
+                2.37,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "R1": 3.0,
+            "R2": 3.0,
+            "thickness": 0.51,
+            "edge_radius": 1.2,
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": [
+                    0.0,
+                    Infinity
+                ],
+                "reflection_range": [
+                    0.0,
+                    Infinity
+                ],
+                "absorption_range": null,
+                "color": [
+                    0.0,
+                    1.0,
+                    1.0
+                ],
+                "opacity": 0.5,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Источник 3",
+        "type": "emitter",
+        "params": {
+            "origin": [
+                0.0,
+                -3.5,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "num_rays": 30,
+            "min_offset": -1.0,
+            "max_offset": 1.0,
+            "wavelength": 550.0,
+            "color": [
+                0.09803921568627451,
+                1.0,
+                0.0
+            ],
+            "energy": 0.16,
+            "current_n": 1.0,
+            "num_spectral_bands": 7,
+            "ray_class": "Ray",
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": null,
+                "absorption_range": null,
+                "color": [
+                    0.0,
+                    1.0,
+                    1.0
+                ],
+                "opacity": 0.5,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Гиперб. линза 4",
+        "type": "hyperbolic_lens",
+        "params": {
+            "origin": [
+                2.37,
+                -3.5,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                180.0
+            ],
+            "radius_of_curvature": 5.0,
+            "thickness": 0.5,
+            "edge_radius": 1.2,
+            "f_target": 2.6,
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": [
+                    0.0,
+                    Infinity
+                ],
+                "reflection_range": [
+                    0.0,
+                    Infinity
+                ],
+                "absorption_range": null,
+                "color": [
+                    0.0,
+                    1.0,
+                    1.0
+                ],
+                "opacity": 0.5,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Плоскость 5",
+        "type": "plane",
+        "params": {
+            "origin": [
+                9.12,
+                -1.53,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "edge_radius": 1.5,
+            "n": 1.0,
+            "shape_type": "rectangle",
+            "width": 2.0,
+            "height": 7.2,
+            "reflection_range": null,
+            "refraction_range": [
+                0,
+                Infinity
+            ],
+            "absorption_range": null,
+            "material": {
+                "n": 1.0,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": null,
+                "absorption_range": [
+                    0.0,
+                    Infinity
+                ],
+                "color": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "opacity": 0.0,
+                "reflectivity": 0.0
+            }
+        }
+    }
+]

@@ -1,0 +1,240 @@
+[
+    {
+        "name": "Входящий свет",
+        "type": "emitter",
+        "params": {
+            "origin": [
+                -10.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "num_rays": 6,
+            "min_offset": -1.2,
+            "max_offset": 1.2,
+            "wavelength": 550.0,
+            "color": [
+                1.0,
+                1.0,
+                0.0
+            ],
+            "energy": 0.56,
+            "current_n": 1.0,
+            "ray_class": "Ray",
+            "num_spectral_bands": 7,
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": null,
+                "absorption_range": null,
+                "color": [
+                    0.0,
+                    1.0,
+                    1.0
+                ],
+                "opacity": 0.5,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Главное зеркало (Primary)",
+        "type": "sphere_surf",
+        "params": {
+            "origin": [
+                5.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "radius": 15.0,
+            "edge_radius": 1.5,
+            "material": {
+                "n": 1.0,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": [
+                    0.0,
+                    Infinity
+                ],
+                "absorption_range": null,
+                "color": [
+                    0.5137254901960784,
+                    0.5137254901960784,
+                    0.5137254901960784
+                ],
+                "opacity": 1.0,
+                "reflectivity": 1.0
+            }
+        }
+    },
+    {
+        "name": "Вторичное зеркало (Secondary)",
+        "type": "plane",
+        "params": {
+            "origin": [
+                -2.5,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                45.0
+            ],
+            "edge_radius": 0.2,
+            "shape_type": "circle",
+            "width": 1.0,
+            "height": 1.0,
+            "material": {
+                "n": 1.0,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": [
+                    0.0,
+                    Infinity
+                ],
+                "absorption_range": null,
+                "color": [
+                    0.4,
+                    0.4,
+                    0.4
+                ],
+                "opacity": 1.0,
+                "reflectivity": 1.0
+            }
+        }
+    },
+    {
+        "name": "Окуляр (Eyepiece)",
+        "type": "lens",
+        "params": {
+            "origin": [
+                -2.5,
+                3.17,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                90.0
+            ],
+            "R1": 4.1,
+            "R2": 2.8,
+            "thickness": 0.2,
+            "edge_radius": 0.6,
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": [
+                    0.0,
+                    Infinity
+                ],
+                "reflection_range": null,
+                "absorption_range": null,
+                "color": [
+                    0.0,
+                    1.0,
+                    1.0
+                ],
+                "opacity": 0.5,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Цилиндр Поверхн. 5",
+        "type": "cylinder_surf",
+        "params": {
+            "origin": [
+                -0.08,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "radius": 1.5,
+            "half_length": 5.0,
+            "n": 1.5,
+            "capping": false,
+            "reflection_range": null,
+            "refraction_range": [
+                0,
+                Infinity
+            ],
+            "absorption_range": null,
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": null,
+                "absorption_range": null,
+                "color": [
+                    0.29411764705882354,
+                    0.29411764705882354,
+                    0.29411764705882354
+                ],
+                "opacity": 0.4,
+                "reflectivity": 0.0
+            }
+        }
+    },
+    {
+        "name": "Цилиндр Поверхн. 6",
+        "type": "cylinder_surf",
+        "params": {
+            "origin": [
+                -2.5,
+                2.26,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                90.0
+            ],
+            "radius": 0.6,
+            "half_length": 1.2,
+            "n": 1.5,
+            "capping": false,
+            "reflection_range": null,
+            "refraction_range": [
+                0,
+                Infinity
+            ],
+            "absorption_range": null,
+            "material": {
+                "n": 1.5,
+                "empirical_coeff": 0.005,
+                "a_offset": 0.01,
+                "refraction_range": null,
+                "reflection_range": null,
+                "absorption_range": null,
+                "color": [
+                    0.35294117647058826,
+                    0.35294117647058826,
+                    0.35294117647058826
+                ],
+                "opacity": 0.4,
+                "reflectivity": 0.0
+            }
+        }
+    }
+]
